@@ -1,0 +1,12 @@
+[
+  {
+    "archive_id": "REPLACE_WITH_REVIEWED_ARCHIVE_IDENTIFIER",
+    "title": "Replace with a reviewed public-domain movie title",
+    "description": "Write a short factual description after checking the source record.",
+    "license_name": "Public domain / CC0 \u2014 verify the exact basis before approval",
+    "rights_evidence_url": "https://archive.org/details/REPLACE_WITH_REVIEWED_ARCHIVE_IDENTIFIER",
+    "rights_review": "pending",
+    "stream_url": "",
+    "download_url": ""
+  }
+]
